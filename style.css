@@ -53,3 +53,16 @@ h2 { font-size: 19px; margin: 18px 0 8px; }
 ul { padding-inline-start: 22px; }
 li { margin: 4px 0; }
 footer { color: var(--muted); font-size: 14px; margin-top: 32px; }
+
+/* Home page */
+.hero h1 { font-size: 36px; margin-bottom: 10px; }
+.lead { font-size: 19px; color: var(--muted); margin: 0 0 24px; max-width: 34em; }
+/* Store badges: the official artwork, unchanged, the same height, with a quarter of their height around them. */
+.badges { display: flex; flex-wrap: wrap; gap: 12px 28px; margin: 0 0 36px; }
+.badge { display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: var(--muted); text-decoration: none; }
+.badge img { height: 48px; width: auto; display: block; }
+.points { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin-bottom: 16px; }
+.point { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 16px 18px; }
+.point h2 { font-size: 16px; margin: 0 0 4px; }
+.point p { margin: 0; color: var(--muted); font-size: 15px; }
+footer a { color: inherit; }
