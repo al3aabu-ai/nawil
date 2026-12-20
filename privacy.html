@@ -17,7 +17,7 @@
 </header>
 
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated: 9 December 2026</p>
+<p class="updated">Last updated: 21 December 2026</p>
 
 <div class="summary">
   <p>The short version</p>
@@ -62,9 +62,11 @@
 <ul>
   <li><strong>Files you receive</strong> are saved where you choose: on the PC, the Downloads\Nawil folder by default; on the iPhone, the Nawil folder in the Files app, or Photos if you turn that on. They stay until you delete them.</li>
   <li><strong>History</strong>: the texts you send and receive, and the names, sizes and times of files. You can stop keeping texts (“Keep sent and received texts” on the PC, “Keep text history” on the iPhone) and clear the history at any time in Settings.</li>
+  <li><strong>Delete for everyone</strong> removes a text or file from both your devices, and a received file from the folder it was saved in if it hasn’t been moved or changed. Photos already in your iPhone’s Photos library stay there.</li>
   <li><strong>The shared notepad</strong> between your phone and each PC.</li>
   <li><strong>Pairing keys.</strong> On the iPhone they are in the Keychain, on this device only, and are not included in backups. On the PC they are encrypted with Windows’ protection for your user account. On the PC, texts and notes are also stored encrypted this way.</li>
-  <li><strong>Settings</strong>, and on the PC a small error log that never contains your texts or file contents (an error message may mention a file’s location).</li>
+  <li><strong>Settings</strong>, and a small log: on the PC an error log that never contains your texts or file contents (an error message may mention a file’s location); on the iPhone a log of connections and transfers that never contains your texts, notes, file names, device names or network addresses.</li>
+  <li><strong>Problem reports.</strong> If you choose “Send a problem report”, Nawil opens an email to us in your own email app with the app and system versions. On the PC it shows you the error log so you can attach it if you want; on the iPhone the log is attached to the email, and “See what the report holds” shows it first. Nothing is sent unless you send that email yourself.</li>
 </ul>
 <p>Like any app’s data, the iPhone history may be included in your own iPhone backup. Removing a paired device deletes its keys, notepad and history. Uninstalling Nawil from the PC deletes everything it keeps, except the files you received. Deleting Nawil from the iPhone deletes everything it keeps, including received files still in its Files folder, so move any you want to keep first.</p>
 </section>
@@ -73,8 +75,11 @@
 <h2>Clipboard</h2>
 <ul>
   <li>On the PC, Nawil can put a text you receive on the clipboard so it is ready to paste (you can switch this off). Just before doing so it remembers the text that was there, if the clipboard held only text, so it can offer “Put back what was there”. That text is kept in memory only and is forgotten when Nawil closes.</li>
+  <li>On the PC, what your phone adds to the shared notepad can also go on the clipboard when you stop typing (you can switch this off). Changes and deletions are not copied.</li>
+  <li>On the PC, Nawil reads the clipboard when you press its shortcut or choose “Send clipboard”, and then sends what is there to your phone over the encrypted connection.</li>
+  <li>Only if you turn on “Share the clipboard with your phone” (it is off at first), the PC also sends text you copy to your connected phone, and puts text your phone shares on its clipboard. This goes over the same encrypted connection, is not kept in your chats or anywhere else, and nothing is sent while the devices are apart. Text that apps mark as private, as password managers do, is never sent.</li>
   <li>By default, texts Nawil copies are kept out of Windows’ clipboard history and are not synced to other PCs.</li>
-  <li>On the iPhone, Nawil only puts text on the clipboard when you tap Copy. It never reads your clipboard.</li>
+  <li>On the iPhone, Nawil puts text on the clipboard only when you tap Copy, and reads the clipboard only when you tap “Send clipboard” or run its “Send Clipboard to PC” shortcut (iOS asks you before it allows that). What it reads goes straight to your PC over the encrypted connection.</li>
 </ul>
 </section>
 
@@ -83,7 +88,7 @@
 <ul>
   <li><strong>Local Network</strong> (iPhone): to find your PC and connect to it.</li>
   <li><strong>Camera</strong> (iPhone): only to scan the code your PC shows. No pictures are taken or saved.</li>
-  <li><strong>Photos</strong> (iPhone): when you pick photos to send, Apple’s photo picker gives Nawil only the ones you choose. Nawil asks to add to your library only if you turn on saving received photos and videos to Photos; it cannot see your library.</li>
+  <li><strong>Photos</strong> (iPhone): when you pick photos to send, Apple’s photo picker gives Nawil only the ones you choose. Nawil asks to add to your library only if you turn on saving received photos and videos to Photos. It asks to see your library only when you open a photo you sent from the list, or turn on “Photos to my PC”, which then sends your new photos to the PC you chose over your Wi-Fi and remembers which ones it sent so none goes twice. You can turn this off, or limit what Nawil sees, in iPhone Settings.</li>
   <li><strong>Notifications</strong>: to tell you when something arrives or needs your answer.</li>
   <li><strong>Windows Firewall</strong> (PC): Nawil adds a rule so your phone can connect to it on port 47821. Starting with Windows is off unless you turn it on.</li>
 </ul>
